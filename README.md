@@ -36,8 +36,6 @@ The file has 472 KB, and the shell loads it in about a second. The screen then s
 
 If the menu shows `CRC error`, run `.defrag` on the file.
 
-A KS1 needs SRAM chips of 20 ns or faster.
-
 ## Make the game file
 
 Use the [NCR Maker](https://www.stalepixels.com/fpga/ncrmaker/): choose Gauntlet, open your ROM files or a zip of them, and save `GAUNTLET.NCR`. It runs in your browser, uploads nothing, and checks each ROM. The [file format](https://www.stalepixels.com/fpga/ncr/) is documented too.
