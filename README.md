@@ -10,7 +10,11 @@ A Gauntlet arcade core for the ZX Spectrum Next. One source tree builds it for a
 
 The core is Atari's Gauntlet board of 1985: the main CPU, a 6502 for the sound, the scrolling playfield, the motion objects, the slapstic protection chip, and all three sound chips. The YM2151 plays the music, the POKEY makes the effects, and the TMS5220 speaks.
 
-**[The core's page](https://www.stalepixels.com/fpga/gauntlet/)** has the controls and how to set it up.
+**[The core's page](https://www.stalepixels.com/fpga/gauntlet/)** has the controls and how to set it up. On a Next with [SPUN](https://spun.nextbestnetwork.com/catalogue/d5rm7r):
+
+```
+.spun get d5rm7r
+```
 
 There is no game in the core. You make a game file from your own ROMs, with the [NCR Maker](https://www.stalepixels.com/fpga/ncrmaker/) in your browser, and the core loads it when it starts. The core is for one game: Gauntlet, revision 14, MAME's `gauntlet` set.
 
@@ -155,6 +159,7 @@ That puts in a coin at frame 500, starts a game at frame 560 and writes two fram
 | `games/` | The template for the game file |
 | `sim/` | The simulation |
 | `third_party/` | The parts of others, unchanged, each with its licence |
+| `spun/` | The script that makes the package for SPUN, the Next's package manager, and its README |
 | `tools/` | The scripts that add this core's notices to `NOTICES.TXT` and that write the 68000's memory files |
 | `framework/` | Submodule with the shell, never edited here |
 
