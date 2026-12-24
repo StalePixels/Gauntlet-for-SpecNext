@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+/core/build/
+/sim/build/
+/games/*.ncr
+/games/*.NCR
